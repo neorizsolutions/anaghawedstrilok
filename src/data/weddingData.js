@@ -20,7 +20,7 @@ export const weddingData = {
   "venue": {
     "name": "St. Raphel Parish Hall",
     "address": "Thykoodam, Vyttila · 24 January 2027, 11:30 AM",
-    "mapUrl": "https://www.google.com/maps?q=St.%20Raphel%20Parish%20Hall%20Thykoodam%20Vyttila&output=embed",
+    "mapUrl": "https://maps.google.com/maps?q=St.%20Raphel%20Parish%20Hall%20Thykoodam%20Vyttila%20Kochi&z=16&output=embed",
     "directionsUrl": "https://maps.app.goo.gl/8sakz4KXLGyF4PTF9"
   },
   "contact": {
