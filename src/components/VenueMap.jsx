@@ -54,6 +54,16 @@ const VenueMap = () => {
           ></iframe>
         </div>
       </motion.div>
+      <div className="text-center mt-6">
+        <a
+          href={weddingData.venue.directionsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-gold px-6 py-3 text-maroon bg-white hover:bg-cream transition-colors"
+        >
+          <FaMapMarkerAlt aria-hidden="true" /> Open in Google Maps
+        </a>
+      </div>
     </div>
   );
 };
