@@ -24,7 +24,7 @@ export const weddingData = {
     "directionsUrl": "https://maps.app.goo.gl/8sakz4KXLGyF4PTF9"
   },
   "contact": {
-    "phoneNumber": "918921500960",
+    "phoneNumber": "917994339722",
     "rsvpMessage": "We would love to celebrate with you.",
     "whatsappMessage": "With the blessings of the Almighty, we invite you to celebrate the wedding of Trilok & Anagha on 24 January 2027, 9:50 AM – 10:30 AM, at Chottanikkara Devi Temple. Following our wedding ceremony, please join us at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM. Your presence and blessings would mean the world to us."
   },
