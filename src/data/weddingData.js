@@ -14,7 +14,7 @@ export const weddingData = {
   },
   "story": {
     "quote": "With the blessings of the Almighty,",
-    "text": "With the blessings of the Almighty, we invite you to celebrate the wedding of Trilok & Anagha on 24 January 2027, 9:50 AM – 10:30 AM, at Chottanikkara Devi Temple. Following our wedding ceremony, please join us at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM. Your presence and blessings would mean the world to us."
+    "text": "With the blessings of the Almighty, we invite you to celebrate the wedding of Anagha & Trilok on 24 January 2027, 9:50 AM – 10:30 AM, at Chottanikkara Devi Temple. Following our wedding ceremony, please join us at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM. Your presence and blessings would mean the world to us."
   },
   "timeline": [],
   "venue": {
@@ -26,7 +26,7 @@ export const weddingData = {
   "contact": {
     "phoneNumber": "917994339722",
     "rsvpMessage": "We would love to celebrate with you.",
-    "whatsappMessage": "With the blessings of the Almighty, we invite you to celebrate the wedding of Trilok & Anagha on 24 January 2027, 9:50 AM – 10:30 AM, at Chottanikkara Devi Temple. Following our wedding ceremony, please join us at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM. Your presence and blessings would mean the world to us."
+    "whatsappMessage": "With the blessings of the Almighty, we invite you to celebrate the wedding of Anagha & Trilok on 24 January 2027, 9:50 AM – 10:30 AM, at Chottanikkara Devi Temple. Following our wedding ceremony, please join us at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM. Your presence and blessings would mean the world to us."
   },
   "events": [
     {

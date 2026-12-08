@@ -28,7 +28,7 @@ const ThankYou = () => {
           <div className="w-16 h-16 rounded-full border border-gold/60 flex items-center justify-center mb-7 shadow-[0_0_24px_rgba(212,175,55,0.25)]">
             <div className="w-12 h-12 rounded-full bg-gold/20 flex items-center justify-center">
               <span className="font-serif text-gold-light text-sm tracking-widest font-semibold">
-                T &amp; A
+                A &amp; T
               </span>
             </div>
           </div>

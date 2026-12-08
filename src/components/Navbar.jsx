@@ -85,7 +85,7 @@ const Navbar = () => {
               isScrolled ? 'text-maroon' : 'text-cream drop-shadow-sm'
             }`}
           >
-            T &amp; A
+            A &amp; T
           </a>
 
           {/* Desktop Menu */}

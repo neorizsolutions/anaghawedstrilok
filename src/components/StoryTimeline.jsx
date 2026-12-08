@@ -18,7 +18,7 @@ export default function StoryTimeline() {
           {weddingData.story.quote}
         </p>
         <h2 className="font-serif text-4xl sm:text-5xl text-maroon mb-4">
-          {weddingData.couple.groom} &amp; {weddingData.couple.bride}
+          {weddingData.couple.bride} &amp; {weddingData.couple.groom}
         </h2>
 
         <LotusDivider className="mb-8" />
@@ -30,18 +30,18 @@ export default function StoryTimeline() {
         <div className="grid sm:grid-cols-2 gap-6 sm:gap-10 my-10 sm:my-12">
           <div className="bg-white/85 border border-gold/25 rounded-2xl p-6 sm:p-8 shadow-sm">
             <h3 className="font-serif text-3xl text-maroon mb-2">
-              {weddingData.couple.groomFullName}
-            </h3>
-            <p className="text-gray-700 font-medium">S/o Lokesan &amp; Prabhala</p>
-            <p className="text-gray-600 text-sm mt-1">Thruthiyil House, Kolathara, Kozhikode</p>
-          </div>
-
-          <div className="bg-white/85 border border-gold/25 rounded-2xl p-6 sm:p-8 shadow-sm">
-            <h3 className="font-serif text-3xl text-maroon mb-2">
               {weddingData.couple.brideFullName}
             </h3>
             <p className="text-gray-700 font-medium">D/o Sudarsanan &amp; Anitha Sudarsanan</p>
             <p className="text-gray-600 text-sm mt-1">Thykoodam, Kochi</p>
+          </div>
+
+          <div className="bg-white/85 border border-gold/25 rounded-2xl p-6 sm:p-8 shadow-sm">
+            <h3 className="font-serif text-3xl text-maroon mb-2">
+              {weddingData.couple.groomFullName}
+            </h3>
+            <p className="text-gray-700 font-medium">S/o Lokesan &amp; Prabhala</p>
+            <p className="text-gray-600 text-sm mt-1">Thruthiyil House, Kolathara, Kozhikode</p>
           </div>
         </div>
 

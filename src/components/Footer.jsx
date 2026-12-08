@@ -4,7 +4,7 @@ const Footer = () => {
   return (
     <footer className="bg-maroon-dark text-cream-light py-12 text-center">
       <div className="max-w-4xl mx-auto px-4">
-        <h2 className="font-serif text-3xl text-cream mb-2">Trilok &amp; Anagha</h2>
+        <h2 className="font-serif text-3xl text-cream mb-2">Anagha &amp; Trilok</h2>
         <p className="text-gold-light/90 font-serif italic text-sm mb-3 tracking-wider">
           Shubhamastu · Mangalam Bhavatu
         </p>

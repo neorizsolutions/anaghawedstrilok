@@ -12,8 +12,8 @@ const RSVPSection = () => {
     
     // Construct WhatsApp message
     const baseMessage = status === 'yes' 
-      ? "Hello Trilok & Anagha, I will be attending your wedding on 24 January 2027 at Chottanikkara Devi Temple, followed by the gathering at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM." 
-      : "Hello Trilok & Anagha, I am sorry I cannot attend your wedding on 24 January 2027. Sending you both my blessings.";
+      ? "Hello Anagha & Trilok, I will be attending your wedding on 24 January 2027 at Chottanikkara Devi Temple, followed by the gathering at St. Raphel Parish Hall, Thykoodam, Vyttila, at 11:30 AM."
+      : "Hello Anagha & Trilok, I am sorry I cannot attend your wedding on 24 January 2027. Sending you both my blessings.";
       
     const finalMessage = message.trim() ? `${baseMessage}\n\nMessage: ${message}` : baseMessage;
     

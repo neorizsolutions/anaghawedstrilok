@@ -59,7 +59,7 @@ const HeroSection = () => {
       >
         <img
           src="/images/couple/2.webp"
-          alt="Trilok and Anagha smiling together"
+          alt="Anagha and Trilok smiling together"
           className="absolute inset-0 w-full h-full object-cover object-[50%_60%]"
         />
         <motion.div
@@ -109,7 +109,7 @@ const HeroSection = () => {
 
         <div>
           <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl lg:text-9xl text-cream mb-3 sm:mb-4 drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)] flex flex-wrap justify-center items-center gap-x-3 sm:gap-x-8 leading-tight">
-            <AnimatedText text={weddingData.couple.groom} delayOffset={0.15} />
+            <AnimatedText text={weddingData.couple.bride} delayOffset={0.15} />
             <motion.span
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -118,7 +118,7 @@ const HeroSection = () => {
             >
               &amp;
             </motion.span>
-            <AnimatedText text={weddingData.couple.bride} delayOffset={0.55} />
+            <AnimatedText text={weddingData.couple.groom} delayOffset={0.55} />
           </h1>
 
           <motion.p
