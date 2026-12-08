@@ -49,9 +49,9 @@ const IntroScreen = ({ isOpened, setIsOpened }) => {
             </p>
 
             <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl text-maroon mb-4 drop-shadow-sm leading-tight">
-              {weddingData.couple.groom}{' '}
+              {weddingData.couple.bride}{' '}
               <span className="text-gold-dark italic text-4xl sm:text-6xl">&amp;</span>{' '}
-              {weddingData.couple.bride}
+              {weddingData.couple.groom}
             </h1>
 
             <LotusDivider className="my-6" />
